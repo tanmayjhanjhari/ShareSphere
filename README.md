@@ -1,5 +1,6 @@
 # ShareSphere
 
+
 Community-driven resource sharing platform built with MERN stack.
 
 ## Tech Stack
